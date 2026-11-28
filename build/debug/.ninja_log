@@ -1,16 +1,8 @@
 # ninja log v5
-1	365	1794508609983840139	CMakeFiles/uincampus_core.dir/src/version.cpp.o	53fa8303ece7c3c4
-2	503	1794508610122838391	CMakeFiles/uincampus_core.dir/src/regles.cpp.o	9c06179f329ef2fc
-2	1299	1794508610917828397	CMakeFiles/uincampus_core.dir/src/calculs.cpp.o	ee406aaeab4cd1cd
-2	2294	1794508611911815901	CMakeFiles/uincampus_core.dir/src/saisie.cpp.o	5291ad38c2c5899c
-2294	2445	1794508612059814040	libuincampus_core.a	c3ab09c4814609e0
-3	6090	1794508615694768343	CMakeFiles/uin-campus.dir/app/main.cpp.o	d2005d2e2cd3f743
-6090	6323	1794508615936765300	uin-campus	15ec0ad98c572738
-18	593	1795079320399861761	CMakeFiles/uincampus_core.dir/src/regles.cpp.o	9c06179f329ef2fc
-17	1295	1795079321102680235	CMakeFiles/uincampus_core.dir/src/calculs.cpp.o	ee406aaeab4cd1cd
-19	2447	1795079322253849312	CMakeFiles/uincampus_core.dir/src/saisie.cpp.o	5291ad38c2c5899c
-2447	2788	1795079322591542108	libuincampus_core.a	c3ab09c4814609e0
-19	6474	1795079326267841114	CMakeFiles/uin-campus.dir/app/main.cpp.o	d2005d2e2cd3f743
-6	345	1795079546930377737	CMakeFiles/uincampus_core.dir/src/regles.cpp.o	9c06179f329ef2fc
-345	482	1795079547062424037	libuincampus_core.a	c3ab09c4814609e0
-482	716	1795079547296507074	uin-campus	15ec0ad98c572738
+2	329	1795884237814394059	src/CMakeFiles/uincampus_core.dir/regles.cpp.o	78a93eddb5ec8bb6
+3	854	1795884238339296003	src/CMakeFiles/uincampus_core.dir/calculs.cpp.o	fcec09cab10c4e35
+3	1595	1795884239079157791	src/CMakeFiles/uincampus_core.dir/saisie.cpp.o	915f2259ab4cc408
+2	3773	1795884241249752305	src/CMakeFiles/uincampus_core.dir/version.cpp.o	f557ccc9552b245c
+3773	4095	1795884241575691417	src/libuincampus_core.a	600a8fa20c6c04f2
+4	4179	1795884241653676849	app/CMakeFiles/uin-campus.dir/main.cpp.o	f16551c7a62c28e3
+4179	4332	1795884241812647152	app/uin-campus	f687509b8e573abc
