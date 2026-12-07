@@ -122,28 +122,49 @@ build cmake_object_order_depends_target_uincampus_core: phony || src/CMakeFiles/
 build src/CMakeFiles/uincampus_core.dir/version.cpp.o: CXX_COMPILER__uincampus_core_unscanned_Debug /home/abdoul-rachid-abdoulaye/uin-campus/src/version.cpp || cmake_object_order_depends_target_uincampus_core
   DEP_FILE = src/CMakeFiles/uincampus_core.dir/version.cpp.o.d
   FLAGS = -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fsanitize=address,undefined -fno-omit-frame-pointer
-  INCLUDES = -I/home/abdoul-rachid-abdoulaye/uin-campus/include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/debug/src/generated
+  INCLUDES = -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/debug/src/generated
   OBJECT_DIR = src/CMakeFiles/uincampus_core.dir
   OBJECT_FILE_DIR = src/CMakeFiles/uincampus_core.dir
 
 build src/CMakeFiles/uincampus_core.dir/regles.cpp.o: CXX_COMPILER__uincampus_core_unscanned_Debug /home/abdoul-rachid-abdoulaye/uin-campus/src/regles.cpp || cmake_object_order_depends_target_uincampus_core
   DEP_FILE = src/CMakeFiles/uincampus_core.dir/regles.cpp.o.d
   FLAGS = -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fsanitize=address,undefined -fno-omit-frame-pointer
-  INCLUDES = -I/home/abdoul-rachid-abdoulaye/uin-campus/include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/debug/src/generated
+  INCLUDES = -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/debug/src/generated
   OBJECT_DIR = src/CMakeFiles/uincampus_core.dir
   OBJECT_FILE_DIR = src/CMakeFiles/uincampus_core.dir
 
 build src/CMakeFiles/uincampus_core.dir/saisie.cpp.o: CXX_COMPILER__uincampus_core_unscanned_Debug /home/abdoul-rachid-abdoulaye/uin-campus/src/saisie.cpp || cmake_object_order_depends_target_uincampus_core
   DEP_FILE = src/CMakeFiles/uincampus_core.dir/saisie.cpp.o.d
   FLAGS = -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fsanitize=address,undefined -fno-omit-frame-pointer
-  INCLUDES = -I/home/abdoul-rachid-abdoulaye/uin-campus/include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/debug/src/generated
+  INCLUDES = -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/debug/src/generated
   OBJECT_DIR = src/CMakeFiles/uincampus_core.dir
   OBJECT_FILE_DIR = src/CMakeFiles/uincampus_core.dir
 
 build src/CMakeFiles/uincampus_core.dir/calculs.cpp.o: CXX_COMPILER__uincampus_core_unscanned_Debug /home/abdoul-rachid-abdoulaye/uin-campus/src/calculs.cpp || cmake_object_order_depends_target_uincampus_core
   DEP_FILE = src/CMakeFiles/uincampus_core.dir/calculs.cpp.o.d
   FLAGS = -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fsanitize=address,undefined -fno-omit-frame-pointer
-  INCLUDES = -I/home/abdoul-rachid-abdoulaye/uin-campus/include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/debug/src/generated
+  INCLUDES = -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/debug/src/generated
+  OBJECT_DIR = src/CMakeFiles/uincampus_core.dir
+  OBJECT_FILE_DIR = src/CMakeFiles/uincampus_core.dir
+
+build src/CMakeFiles/uincampus_core.dir/note.cpp.o: CXX_COMPILER__uincampus_core_unscanned_Debug /home/abdoul-rachid-abdoulaye/uin-campus/src/note.cpp || cmake_object_order_depends_target_uincampus_core
+  DEP_FILE = src/CMakeFiles/uincampus_core.dir/note.cpp.o.d
+  FLAGS = -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fsanitize=address,undefined -fno-omit-frame-pointer
+  INCLUDES = -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/debug/src/generated
+  OBJECT_DIR = src/CMakeFiles/uincampus_core.dir
+  OBJECT_FILE_DIR = src/CMakeFiles/uincampus_core.dir
+
+build src/CMakeFiles/uincampus_core.dir/ue.cpp.o: CXX_COMPILER__uincampus_core_unscanned_Debug /home/abdoul-rachid-abdoulaye/uin-campus/src/ue.cpp || cmake_object_order_depends_target_uincampus_core
+  DEP_FILE = src/CMakeFiles/uincampus_core.dir/ue.cpp.o.d
+  FLAGS = -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fsanitize=address,undefined -fno-omit-frame-pointer
+  INCLUDES = -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/debug/src/generated
+  OBJECT_DIR = src/CMakeFiles/uincampus_core.dir
+  OBJECT_FILE_DIR = src/CMakeFiles/uincampus_core.dir
+
+build src/CMakeFiles/uincampus_core.dir/etudiant.cpp.o: CXX_COMPILER__uincampus_core_unscanned_Debug /home/abdoul-rachid-abdoulaye/uin-campus/src/etudiant.cpp || cmake_object_order_depends_target_uincampus_core
+  DEP_FILE = src/CMakeFiles/uincampus_core.dir/etudiant.cpp.o.d
+  FLAGS = -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fsanitize=address,undefined -fno-omit-frame-pointer
+  INCLUDES = -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/debug/src/generated
   OBJECT_DIR = src/CMakeFiles/uincampus_core.dir
   OBJECT_FILE_DIR = src/CMakeFiles/uincampus_core.dir
 
@@ -155,7 +176,7 @@ build src/CMakeFiles/uincampus_core.dir/calculs.cpp.o: CXX_COMPILER__uincampus_c
 #############################################
 # Link the static library src/libuincampus_core.a
 
-build src/libuincampus_core.a: CXX_STATIC_LIBRARY_LINKER__uincampus_core_Debug src/CMakeFiles/uincampus_core.dir/version.cpp.o src/CMakeFiles/uincampus_core.dir/regles.cpp.o src/CMakeFiles/uincampus_core.dir/saisie.cpp.o src/CMakeFiles/uincampus_core.dir/calculs.cpp.o
+build src/libuincampus_core.a: CXX_STATIC_LIBRARY_LINKER__uincampus_core_Debug src/CMakeFiles/uincampus_core.dir/version.cpp.o src/CMakeFiles/uincampus_core.dir/regles.cpp.o src/CMakeFiles/uincampus_core.dir/saisie.cpp.o src/CMakeFiles/uincampus_core.dir/calculs.cpp.o src/CMakeFiles/uincampus_core.dir/note.cpp.o src/CMakeFiles/uincampus_core.dir/ue.cpp.o src/CMakeFiles/uincampus_core.dir/etudiant.cpp.o
   LANGUAGE_COMPILE_FLAGS = -g
   OBJECT_DIR = src/CMakeFiles/uincampus_core.dir
   POST_BUILD = :
@@ -245,7 +266,7 @@ build cmake_object_order_depends_target_uin-campus: phony || cmake_object_order_
 build app/CMakeFiles/uin-campus.dir/main.cpp.o: CXX_COMPILER__uin-campus_unscanned_Debug /home/abdoul-rachid-abdoulaye/uin-campus/app/main.cpp || cmake_object_order_depends_target_uin-campus
   DEP_FILE = app/CMakeFiles/uin-campus.dir/main.cpp.o.d
   FLAGS = -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fsanitize=address,undefined -fno-omit-frame-pointer
-  INCLUDES = -I/home/abdoul-rachid-abdoulaye/uin-campus/include
+  INCLUDES = -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/debug/src/generated
   OBJECT_DIR = app/CMakeFiles/uin-campus.dir
   OBJECT_FILE_DIR = app/CMakeFiles/uin-campus.dir
 
@@ -372,14 +393,14 @@ build src/all: phony src/libuincampus_core.a
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja: RERUN_CMAKE | /home/abdoul-rachid-abdoulaye/uin-campus/CMakeLists.txt /home/abdoul-rachid-abdoulaye/uin-campus/app/CMakeLists.txt /home/abdoul-rachid-abdoulaye/uin-campus/src/CMakeLists.txt /home/abdoul-rachid-abdoulaye/uin-campus/src/config.hpp.in /usr/share/cmake-3.28/Modules/CMakeCXXInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-CXX.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-GNU-CXX.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake /usr/share/cmake-3.28/Modules/Platform/Linux.cmake /usr/share/cmake-3.28/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/3.28.3/CMakeCXXCompiler.cmake CMakeFiles/3.28.3/CMakeSystem.cmake
+build build.ninja: RERUN_CMAKE | /home/abdoul-rachid-abdoulaye/uin-campus/CMakeLists.txt /home/abdoul-rachid-abdoulaye/uin-campus/app/CMakeLists.txt /home/abdoul-rachid-abdoulaye/uin-campus/src/CMakeLists.txt /usr/share/cmake-3.28/Modules/CMakeCXXInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-CXX.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-GNU-CXX.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake /usr/share/cmake-3.28/Modules/Platform/Linux.cmake /usr/share/cmake-3.28/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/3.28.3/CMakeCXXCompiler.cmake CMakeFiles/3.28.3/CMakeSystem.cmake
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build /home/abdoul-rachid-abdoulaye/uin-campus/CMakeLists.txt /home/abdoul-rachid-abdoulaye/uin-campus/app/CMakeLists.txt /home/abdoul-rachid-abdoulaye/uin-campus/src/CMakeLists.txt /home/abdoul-rachid-abdoulaye/uin-campus/src/config.hpp.in /usr/share/cmake-3.28/Modules/CMakeCXXInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-CXX.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-GNU-CXX.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake /usr/share/cmake-3.28/Modules/Platform/Linux.cmake /usr/share/cmake-3.28/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/3.28.3/CMakeCXXCompiler.cmake CMakeFiles/3.28.3/CMakeSystem.cmake: phony
+build /home/abdoul-rachid-abdoulaye/uin-campus/CMakeLists.txt /home/abdoul-rachid-abdoulaye/uin-campus/app/CMakeLists.txt /home/abdoul-rachid-abdoulaye/uin-campus/src/CMakeLists.txt /usr/share/cmake-3.28/Modules/CMakeCXXInformation.cmake /usr/share/cmake-3.28/Modules/CMakeCommonLanguageInclude.cmake /usr/share/cmake-3.28/Modules/CMakeGenericSystem.cmake /usr/share/cmake-3.28/Modules/CMakeInitializeConfigs.cmake /usr/share/cmake-3.28/Modules/CMakeLanguageInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInformation.cmake /usr/share/cmake-3.28/Modules/CMakeSystemSpecificInitialize.cmake /usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU-CXX.cmake /usr/share/cmake-3.28/Modules/Compiler/GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-GNU-CXX.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-GNU.cmake /usr/share/cmake-3.28/Modules/Platform/Linux-Initialize.cmake /usr/share/cmake-3.28/Modules/Platform/Linux.cmake /usr/share/cmake-3.28/Modules/Platform/UnixPaths.cmake CMakeCache.txt CMakeFiles/3.28.3/CMakeCXXCompiler.cmake CMakeFiles/3.28.3/CMakeSystem.cmake: phony
 
 
 #############################################

@@ -2,13 +2,14 @@
 #include "uincampus/config.hpp" // généré par CMake
 
 #include <format>
+#include <string>
+#include <string_view>
 
 namespace uin {
 
 namespace {
 
-std::string compilateur()
-{
+std::string compilateur() {
     // Clang définit aussi _GNUC_ : il doit être testé en premier.
 #if defined(_clang_)
     return std::format("Clang {}.{}.{}", _clang_major, __clang_minor_,
@@ -25,16 +26,14 @@ std::string compilateur()
 
 } // namespace
 
-std::string_view version()
-{
+std::string_view version() {
     return config::version;
 }
 
-std::string informationsConstruction()
-{
+std::string informationsConstruction() {
     const std::string_view configuration =
         config::typeConstruction.empty() ? std::string_view{"multi-configuration"}
-                                       : config::typeConstruction;
+                                         : config::typeConstruction;
 
     return std::format("{} {} - {} - C++ ({}) - {}",
                        config::nomProjet, config::version, compilateur(),
