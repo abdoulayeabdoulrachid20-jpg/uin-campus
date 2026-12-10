@@ -5,12 +5,20 @@
 
 namespace uin {
 
-Note::Note(double valeur) : valeur_{valeur}
-{
+Note::Note(double valeur) : valeur_(valeur) {
     if (!estNoteValide(valeur_)) {
-        throw std::invalid_argument(std::format(
-            "Note invalide : {} (attendu entre {} et {})", valeur_, noteMin, noteMax));
+        throw std::invalid_argument(
+            std::format("Note invalide : {} (attendu entre {} et {})",
+                        valeur_, noteMin, noteMax));
     }
+}
+
+Note Note::depuisBareme(double valeur, double bareme) {
+    if (!(bareme > 0.0)) {
+        throw std::invalid_argument(
+            std::format("Barème invalide : {}", bareme));
+    }
+    return Note(valeur * noteMax / bareme);
 }
 
 } // namespace uin
