@@ -1,0 +1,2 @@
+/usr/bin/ar qc libuincampus_core.a CMakeFiles/uincampus_core.dir/version.cpp.o CMakeFiles/uincampus_core.dir/regles.cpp.o CMakeFiles/uincampus_core.dir/saisie.cpp.o CMakeFiles/uincampus_core.dir/calculs.cpp.o CMakeFiles/uincampus_core.dir/note.cpp.o CMakeFiles/uincampus_core.dir/ue.cpp.o CMakeFiles/uincampus_core.dir/etudiant.cpp.o
+/usr/bin/ranlib libuincampus_core.a

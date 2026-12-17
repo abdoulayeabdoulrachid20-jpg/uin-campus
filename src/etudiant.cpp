@@ -1,75 +1,87 @@
 #include "uincampus/etudiant.hpp"
 
-#include <cassert>
 #include <format>
 #include <stdexcept>
 #include <utility>
 
 namespace uin {
 
-Etudiant::Etudiant(Identite identite) : identite_(std::move(identite)) {
-    if (identite_.matricule.empty()) {
-        throw std::invalid_argument("Étudiant : le matricule est obligatoire");
-    }
-    if (identite_.nom.empty() || identite_.prenom.empty()) {
-        throw std::invalid_argument(
-            std::format("Étudiant {} : le nom et le prénom sont obligatoires", identite_.matricule));
-    }
+namespace {
+
+void verifierIdentite(const Identite &identite) {
+  if (identite.matricule.empty() || identite.nom.empty() ||
+      identite.prenom.empty()) {
+    throw std::invalid_argument(
+        "Etudiant : le matricule, le nom et le prénom sont obligatoires");
+  }
 }
 
-Etudiant::Etudiant(Identite identite, std::initializer_list<ResultatUE> resultats)
-    : Etudiant(std::move(identite)) {
-    for (const auto& [ue, note] : resultats) {
-        enregistrerResultat(ue, note);
-    }
+} // namespace
+
+Etudiant::Etudiant(Identite identite) : identite_{std::move(identite)} {
+  verifierIdentite(identite_);
+}
+
+Etudiant::Etudiant(Identite identite,
+                   std::initializer_list<ResultatUE> resultats)
+    : identite_{std::move(identite)} {
+  verifierIdentite(identite_);
+  for (const ResultatUE &r : resultats) {
+    enregistrerResultat(r.ue, r.note);
+  }
 }
 
 std::string Etudiant::nomComplet() const {
-    return std::format("{} {}", identite_.prenom, identite_.nom);
+  return std::format("{} {}", identite_.prenom, identite_.nom);
 }
 
-void Etudiant::enregistrerResultat(const UE& ue, Note note) {
-    for (ResultatUE& resultat : resultats_) {
-        if (resultat.ue.code() == ue.code()) {
-            resultat.note = note;
-            return;
-        }
+void Etudiant::enregistrerResultat(const UE &ue, Note note) {
+  for (ResultatUE &resultat : resultats_) {
+    if (resultat.ue.code() == ue.code()) {
+      resultat.note = std::move(note);
+      return;
     }
-    resultats_.push_back(ResultatUE{.ue = ue, .note = note});
+  }
+  resultats_.push_back(ResultatUE{ue, std::move(note)});
 }
 
 double Etudiant::moyenne() const {
-    assert(aDesResultats() && "Etudiant::moyenne() : aucun résultat");
-    double sommePonderee{0.0};
-    double sommeCoefficients{0.0};
-    for (const auto& [ue, note] : resultats_) {
-        sommePonderee += note.valeur() * ue.coefficient();
-        sommeCoefficients += ue.coefficient();
-    }
-    return sommePonderee / sommeCoefficients;
+  if (!aDesResultats()) {
+    throw std::logic_error("Etudiant::moyenne : aucun résultat enregistré");
+  }
+  double sommePonderee{0.0};
+  double sommeCoefficients{0.0};
+  for (const ResultatUE &r : resultats_) {
+    const double coef = r.ue.coefficient();
+    sommePonderee += r.note.valeur() * coef;
+    sommeCoefficients += coef;
+  }
+  return sommeCoefficients > 0.0 ? (sommePonderee / sommeCoefficients) : 0.0;
 }
 
 int Etudiant::creditsObtenus() const {
-    int total{0};
-    for (const auto& [ue, note] : resultats_) {
-        if (note.estValidante()) {
-            total += ue.credits();
-        }
+  int total{0};
+  for (const ResultatUE &r : resultats_) {
+    if (r.note.valeur() >= 10.0) {
+      total += r.ue.credits();
     }
-    return total;
+  }
+  return total;
 }
 
 int Etudiant::creditsInscrits() const {
-    int total{0};
-    for (const ResultatUE& resultat : resultats_) {
-        total += resultat.ue.credits();
-    }
-    return total;
+  int total{0};
+  for (const ResultatUE &r : resultats_) {
+    total += r.ue.credits();
+  }
+  return total;
 }
 
 Mention Etudiant::mention() const {
-    assert(aDesResultats() && "Etudiant::mention() : aucun résultat");
-    return mentionPour(moyenne());
+  if (!aDesResultats()) {
+    throw std::logic_error("Etudiant::mention : aucun résultat enregistré");
+  }
+  return mentionPour(moyenne());
 }
 
 } // namespace uin

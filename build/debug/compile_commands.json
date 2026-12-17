@@ -43,6 +43,12 @@
 },
 {
   "directory": "/home/abdoul-rachid-abdoulaye/uin-campus/build/debug",
+  "command": "/usr/bin/g++-14 -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/debug/src/generated -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fsanitize=address,undefined -fno-omit-frame-pointer -o src/CMakeFiles/uincampus_core.dir/promotion.cpp.o -c /home/abdoul-rachid-abdoulaye/uin-campus/src/promotion.cpp",
+  "file": "/home/abdoul-rachid-abdoulaye/uin-campus/src/promotion.cpp",
+  "output": "src/CMakeFiles/uincampus_core.dir/promotion.cpp.o"
+},
+{
+  "directory": "/home/abdoul-rachid-abdoulaye/uin-campus/build/debug",
   "command": "/usr/bin/g++-14 -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/debug/src/generated -g -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -fsanitize=address,undefined -fno-omit-frame-pointer -o app/CMakeFiles/uin-campus.dir/main.cpp.o -c /home/abdoul-rachid-abdoulaye/uin-campus/app/main.cpp",
   "file": "/home/abdoul-rachid-abdoulaye/uin-campus/app/main.cpp",
   "output": "app/CMakeFiles/uin-campus.dir/main.cpp.o"

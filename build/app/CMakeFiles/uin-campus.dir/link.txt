@@ -1,0 +1,1 @@
+/usr/bin/c++ "CMakeFiles/uin-campus.dir/main.cpp.o" -o uin-campus  ../src/libuincampus_core.a 

@@ -1,0 +1,50 @@
+[
+{
+  "directory": "/home/abdoul-rachid-abdoulaye/uin-campus/build/src",
+  "command": "/usr/bin/c++  -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/src/generated -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/uincampus_core.dir/version.cpp.o -c /home/abdoul-rachid-abdoulaye/uin-campus/src/version.cpp",
+  "file": "/home/abdoul-rachid-abdoulaye/uin-campus/src/version.cpp",
+  "output": "src/CMakeFiles/uincampus_core.dir/version.cpp.o"
+},
+{
+  "directory": "/home/abdoul-rachid-abdoulaye/uin-campus/build/src",
+  "command": "/usr/bin/c++  -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/src/generated -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/uincampus_core.dir/regles.cpp.o -c /home/abdoul-rachid-abdoulaye/uin-campus/src/regles.cpp",
+  "file": "/home/abdoul-rachid-abdoulaye/uin-campus/src/regles.cpp",
+  "output": "src/CMakeFiles/uincampus_core.dir/regles.cpp.o"
+},
+{
+  "directory": "/home/abdoul-rachid-abdoulaye/uin-campus/build/src",
+  "command": "/usr/bin/c++  -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/src/generated -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/uincampus_core.dir/saisie.cpp.o -c /home/abdoul-rachid-abdoulaye/uin-campus/src/saisie.cpp",
+  "file": "/home/abdoul-rachid-abdoulaye/uin-campus/src/saisie.cpp",
+  "output": "src/CMakeFiles/uincampus_core.dir/saisie.cpp.o"
+},
+{
+  "directory": "/home/abdoul-rachid-abdoulaye/uin-campus/build/src",
+  "command": "/usr/bin/c++  -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/src/generated -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/uincampus_core.dir/calculs.cpp.o -c /home/abdoul-rachid-abdoulaye/uin-campus/src/calculs.cpp",
+  "file": "/home/abdoul-rachid-abdoulaye/uin-campus/src/calculs.cpp",
+  "output": "src/CMakeFiles/uincampus_core.dir/calculs.cpp.o"
+},
+{
+  "directory": "/home/abdoul-rachid-abdoulaye/uin-campus/build/src",
+  "command": "/usr/bin/c++  -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/src/generated -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/uincampus_core.dir/note.cpp.o -c /home/abdoul-rachid-abdoulaye/uin-campus/src/note.cpp",
+  "file": "/home/abdoul-rachid-abdoulaye/uin-campus/src/note.cpp",
+  "output": "src/CMakeFiles/uincampus_core.dir/note.cpp.o"
+},
+{
+  "directory": "/home/abdoul-rachid-abdoulaye/uin-campus/build/src",
+  "command": "/usr/bin/c++  -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/src/generated -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/uincampus_core.dir/ue.cpp.o -c /home/abdoul-rachid-abdoulaye/uin-campus/src/ue.cpp",
+  "file": "/home/abdoul-rachid-abdoulaye/uin-campus/src/ue.cpp",
+  "output": "src/CMakeFiles/uincampus_core.dir/ue.cpp.o"
+},
+{
+  "directory": "/home/abdoul-rachid-abdoulaye/uin-campus/build/src",
+  "command": "/usr/bin/c++  -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/src/generated -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/uincampus_core.dir/etudiant.cpp.o -c /home/abdoul-rachid-abdoulaye/uin-campus/src/etudiant.cpp",
+  "file": "/home/abdoul-rachid-abdoulaye/uin-campus/src/etudiant.cpp",
+  "output": "src/CMakeFiles/uincampus_core.dir/etudiant.cpp.o"
+},
+{
+  "directory": "/home/abdoul-rachid-abdoulaye/uin-campus/build/app",
+  "command": "/usr/bin/c++  -I/home/abdoul-rachid-abdoulaye/uin-campus/src/../include -I/home/abdoul-rachid-abdoulaye/uin-campus/build/src/generated -std=gnu++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/uin-campus.dir/main.cpp.o -c /home/abdoul-rachid-abdoulaye/uin-campus/app/main.cpp",
+  "file": "/home/abdoul-rachid-abdoulaye/uin-campus/app/main.cpp",
+  "output": "app/CMakeFiles/uin-campus.dir/main.cpp.o"
+}
+]
