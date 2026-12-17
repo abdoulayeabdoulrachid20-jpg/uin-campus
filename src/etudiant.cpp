@@ -9,10 +9,10 @@ namespace uin {
 namespace {
 
 void verifierIdentite(const Identite &identite) {
-  if (identite.matricule.empty() || identite.nom.empty() ||
-      identite.prenom.empty()) {
+  if (identite.nom.empty() || identite.prenom.empty()) {
     throw std::invalid_argument(
-        "Etudiant : le matricule, le nom et le prénom sont obligatoires");
+        std::format("Étudiant {} : le nom et le prénom sont obligatoires",
+                    identite.matricule.texte()));
   }
 }
 

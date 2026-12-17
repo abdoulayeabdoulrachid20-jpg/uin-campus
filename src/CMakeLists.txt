@@ -7,6 +7,7 @@ add_library(uincampus_core
     ue.cpp
     etudiant.cpp
     promotion.cpp
+    matricule.cpp
 )
 
 add_library(uin::core ALIAS uincampus_core)

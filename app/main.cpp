@@ -9,6 +9,7 @@
 
 #include "uincampus/calculs.hpp"
 #include "uincampus/etudiant.hpp"
+#include "uincampus/matricule.hpp"
 #include "uincampus/note.hpp"
 #include "uincampus/promotion.hpp"
 #include "uincampus/regles.hpp"
@@ -17,6 +18,24 @@
 #include "uincampus/version.hpp"
 
 namespace {
+
+[[nodiscard]] uin::Matricule
+saisirMatricule(uin::Matricule::Generateur &generateur) {
+  while (true) {
+    const std::string saisie =
+        uin::lireTexte("  Matricule (Entrée = attribution automatique) : ");
+    if (saisie.empty()) {
+      uin::Matricule attribue = generateur.suivant();
+      std::println("    -> matricule attribué : {}", attribue.texte());
+      return attribue;
+    }
+    if (uin::Matricule::estValide(saisie)) {
+      return uin::Matricule{saisie};
+    }
+    std::println("  Format attendu : {}-AAAA-NNN (ex. {}-2026-001)",
+                 uin::Matricule::prefixe, uin::Matricule::prefixe);
+  }
+}
 
 void afficherReleve(const uin::Etudiant &etudiant) {
   std::println("\n--- Relevé de {} ({}) ---", etudiant.nomComplet(),
@@ -55,10 +74,11 @@ void afficherClassement(const uin::Promotion &promotion) {
   std::println("Classement - {} ({} étudiant(s))", promotion.nom(),
                promotion.effectif());
   std::println("{:=<64}", "");
-  int rang{1};
-  for (const uin::Etudiant *e : promotion.classement()) {
-    std::println("{:>3}. {:<32} {:>6.2f} {}", rang++, e->nomComplet(),
-                 uin::arrondir(e->moyenne()), uin::libelle(e->mention()));
+
+  for (const auto &[rang, etudiant] : promotion.classement()) {
+    std::println("{:>3}. {:<32} {:>6.2f} {}", rang, etudiant->nomComplet(),
+                 uin::arrondir(etudiant->moyenne()),
+                 uin::libelle(etudiant->mention()));
   }
 }
 
@@ -78,17 +98,20 @@ int main() {
       ues.push_back(saisirUE(i));
     }
 
-    // 2. Les étudiants et leurs notes
+    // 2. Année d'inscription, générateur et saisie des étudiants
+    const int annee =
+        uin::lireEntier("Année d'inscription (2000 à 2100) : ", 2000, 2100);
+    uin::Matricule::Generateur generateur(annee);
+
     const int nbEtudiants =
         uin::lireEntier("\nNombre d'étudiants (1 à 100) : ", 1, 100);
     for (int i{1}; i <= nbEtudiants; ++i) {
       std::println("\nÉtudiant {}", i);
-      uin::Identite identite{
-          .matricule = uin::lireTexteNonVide("  Matricule : "),
+      uin::Etudiant etudiant{uin::Identite{
+          .matricule = saisirMatricule(generateur),
           .nom = uin::lireTexteNonVide("  Nom : "),
           .prenom = uin::lireTexteNonVide("  Prénom : "),
-      };
-      uin::Etudiant etudiant{std::move(identite)};
+      }};
 
       for (const uin::UE &ue : ues) {
         const double note =

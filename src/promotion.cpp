@@ -1,6 +1,8 @@
 #include "uincampus/promotion.hpp"
+#include "uincampus/calculs.hpp" // arrondir
 
 #include <algorithm>
+#include <cstddef>
 #include <format>
 #include <ranges>
 #include <stdexcept>
@@ -26,6 +28,10 @@ Promotion::Promotion(std::string nom) : nom_{std::move(nom)} {
 }
 
 void Promotion::inscrire(Etudiant etudiant) {
+  if (etudiants_.size() >= effectifMax) {
+    throw std::length_error(std::format(
+        "{} : effectif maximal atteint ({} étudiants)", nom_, effectifMax));
+  }
   if (estInscrit(etudiant.matricule())) {
     throw std::invalid_argument(std::format(
         "Le matricule {} est déjà inscrit en {}", etudiant.matricule(), nom_));
@@ -50,30 +56,36 @@ Etudiant Promotion::retirer(std::string_view matricule) {
   for (auto it = etudiants_.begin(); it != etudiants_.end(); ++it) {
     if (it->matricule() == matricule) {
       Etudiant retire = std::move(*it);
-      // l'élément du vecteur devient « déplacé »
       etudiants_.erase(it);
-      // puis il est supprimé
       return retire;
-      // NRVO ou déplacement implicite
     }
   }
   throw std::out_of_range(
       std::format("Aucun étudiant de matricule {} en {}", matricule, nom_));
 }
 
-std::vector<const Etudiant *> Promotion::classement() const {
-  std::vector<const Etudiant *> resultat;
-  resultat.reserve(etudiants_.size());
+auto Promotion::classement() const -> std::vector<LigneClassement> {
+  std::vector<const Etudiant *> tries;
+  tries.reserve(etudiants_.size());
   for (const Etudiant &e : etudiants_) {
     if (e.aDesResultats()) {
-      resultat.push_back(&e);
+      tries.push_back(&e);
     }
   }
-  std::ranges::stable_sort(resultat,
+  std::ranges::stable_sort(tries,
                            [](const Etudiant *a, const Etudiant *b) -> bool {
                              return a->moyenne() > b->moyenne();
                            });
-  return resultat;
+
+  std::vector<LigneClassement> lignes;
+  lignes.reserve(tries.size());
+  for (std::size_t i{0}; i < tries.size(); ++i) {
+    const bool exAequo = i > 0 && arrondir(tries[i]->moyenne()) ==
+                                      arrondir(tries[i - 1]->moyenne());
+    const int rang = exAequo ? lignes.back().rang : static_cast<int>(i) + 1;
+    lignes.push_back(LigneClassement{.rang = rang, .etudiant = tries[i]});
+  }
+  return lignes;
 }
 
 } // namespace uin
